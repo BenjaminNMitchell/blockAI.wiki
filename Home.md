@@ -1,7 +1,6 @@
 # Block AI
 
-
-##Goal:
+## Goal:
 The goal of this project is to create an AI Agent to play the board game blokus.
 
 The implementation is based of this paper: 
